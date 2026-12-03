@@ -1,0 +1,9 @@
+using 'main.bicep'
+
+// Your name, once. Change 'name' to your own name. The names below are built from it.
+var name = 'meilok'
+
+param planName = 'asp-waypoint-${name}'
+param planSku = 'P0v3'
+param appName = 'app-waypoint-${name}'
+param linuxFxVersion = 'NODE|24-lts'
