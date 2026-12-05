@@ -43,6 +43,15 @@ module appService 'modules/app-service.bicep' = {
     linuxFxVersion: linuxFxVersion
   }
 }
+module alerts 'modules/alerts.bicep' = {
+  name: 'alerts'
+  params: {
+    location: location
+    workspaceId: logAnalytics.outputs.workspaceId
+    actionGroupName: actionGroupName
+    alertEmail: alertEmail
+  }
+}
 
 output appServiceUrl string = appService.outputs.appServiceUrl
 output registryLoginServer string = containerRegistry.outputs.loginServer
