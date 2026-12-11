@@ -78,3 +78,6 @@ the first time it starts against an empty database. The first line in the log th
 | `src/app.js` | The routes |
 | `src/store.js` | Saving and reading links, in Sqlite or SQL Server |
 | `tests/links.test.js` | The tests |
+
+
+- [Incident report](docs/incident-report.md)  <!-- [!new] -->
