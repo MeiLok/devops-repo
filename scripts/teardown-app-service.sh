@@ -7,7 +7,7 @@ NAME="${1:?Give the name of the web app as the first argument}"
 RESOURCE_GROUP="${2:?Give the name of the resource group as the second argument}"
 
 
-PLAN_NAME=asp-waypoint-$NAME
+#PLAN_NAME=asp-waypoint-$NAME
 APP_NAME=app-waypoint-$NAME
 
 echo "==> Delete app service $APP_NAME"
