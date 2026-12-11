@@ -40,6 +40,8 @@ gh secret set AZURE_TENANT_ID --body "$TENANT_ID"
 gh secret set AZURE_SUBSCRIPTION_ID --body "$SUBSCRIPTION_ID"
 gh variable set AZURE_APP_NAME --body "$APP_NAME"
 gh variable set AZURE_RESOURCE_GROUP --body "$RESOURCE_GROUP"
+export ALERT_EMAIL=namn@example.com
+gh variable set ALERT_EMAIL --body "$ALERT_EMAIL"
 
 az deployment group create \
   --resource-group "$RESOURCE_GROUP" \

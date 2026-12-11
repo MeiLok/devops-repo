@@ -16,6 +16,15 @@ param linuxFxVersion string
 @description('Name of the container registry. Letters and digits only, unique in all of Azure.')
 param registryName string
 
+@description('Name of the action group that gets the alerts.')
+param actionGroupName string
+
+@description('Name of the Log Analytics workspace.')
+param workspaceName string
+
+@description('Where alerts are sent.')
+param alertEmail string
+
 module appServicePlan 'modules/app-service-plan.bicep' = {
   name: 'app-service-plan'
   params: {
@@ -50,6 +59,14 @@ module alerts 'modules/alerts.bicep' = {
     workspaceId: logAnalytics.outputs.workspaceId
     actionGroupName: actionGroupName
     alertEmail: alertEmail
+  }
+}
+
+module logAnalytics 'modules/log-analytics.bicep' = {
+  name: 'log-analytics'
+  params: {
+    location: location
+    workspaceName: workspaceName
   }
 }
 

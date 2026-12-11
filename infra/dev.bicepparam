@@ -11,3 +11,4 @@ param linuxFxVersion = 'NODE|24-lts'
 param registryName = 'crwaypoint${name}'
 param actionGroupName = 'ag-waypoint-${name}'
 param alertEmail = readEnvironmentVariable('ALERT_EMAIL')
+param workspaceName = 'log-waypoint-${name}'
